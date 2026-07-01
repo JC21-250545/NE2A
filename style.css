@@ -1,0 +1,108 @@
+/* ページ背景と中央配置 */
+:root {
+  --bg: #ffff66;
+  --white: #ffffff;
+  --title: #999900;
+  --term-title: #6666ff;
+  --text: #000000;
+  --border: #999900;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hiragino Kaku Gothic ProN", "Meiryo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 24px 0 48px;
+}
+
+.container {
+  width: 600px;
+  margin: 0 auto;
+  padding: 0 0 24px;
+}
+
+.title-wrap {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.title-wrap h1 {
+  margin: 0;
+  color: var(--title);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.term {
+  background: var(--white);
+  padding: 22px 24px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.term-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.term-item {
+  margin-bottom: 18px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.term-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 10px;
+  height: 10px;
+  background: var(--term-title);
+}
+
+.term-item:last-child {
+  margin-bottom: 0;
+}
+
+.term h2 {
+  margin: 0 0 10px;
+  color: var(--term-title);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.term p {
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.site-footer {
+  background: transparent;
+  padding: 2px 0 0;
+  margin: 6px auto 0;
+  width: 600px;
+  border: none;
+  text-align: left;
+}
+
+.site-footer small {
+  color: #333333;
+  font-size: 12px;
+}
